@@ -1,11 +1,8 @@
 package reachMobile.preparation.genericPrep;
 
-public class BoundedGenericAverage<T extends Number> {
-    private final T[] numbers;
-
+public record BoundedGenericAverage<T extends Number>(T... numbers) {
     @SafeVarargs
-    public BoundedGenericAverage(T... numbers) {
-        this.numbers = numbers;
+    public BoundedGenericAverage {
     }
 
     public double average() {
